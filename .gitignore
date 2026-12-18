@@ -1,0 +1,37 @@
+# Python cache and build artefacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+build/
+dist/
+
+# Virtual environments and local editor configuration
+.venv/
+venv/
+env/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Training checkpoints / large intermediate arrays
+results/checkpoints/
+*.pt
+*.pth
+results/generated/*.npz
+
+# LaTeX compilation artefacts (keep .tex and .pdf)
+*.aux
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.toc
+*.out
