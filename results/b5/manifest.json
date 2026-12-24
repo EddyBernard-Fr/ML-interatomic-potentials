@@ -1,0 +1,998 @@
+{
+  "format_version": "b5-1",
+  "run_id": "b5-20261223T124614Z-e3d7bd4f",
+  "created_utc": "2026-12-23T12:46:14.790292Z",
+  "plan": [
+    {
+      "order": 0,
+      "id": "h2_r0550",
+      "system": "h2",
+      "n_atoms": 2,
+      "species": [
+        "H",
+        "H"
+      ],
+      "params": {
+        "r_mA": 550,
+        "theta_deg": null,
+        "R_mA": null
+      },
+      "positions_ang": [
+        [
+          -0.275,
+          0.0,
+          0.0
+        ],
+        [
+          0.275,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "order": 1,
+      "id": "h2_r0650",
+      "system": "h2",
+      "n_atoms": 2,
+      "species": [
+        "H",
+        "H"
+      ],
+      "params": {
+        "r_mA": 650,
+        "theta_deg": null,
+        "R_mA": null
+      },
+      "positions_ang": [
+        [
+          -0.325,
+          0.0,
+          0.0
+        ],
+        [
+          0.325,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "order": 2,
+      "id": "h2_r0700",
+      "system": "h2",
+      "n_atoms": 2,
+      "species": [
+        "H",
+        "H"
+      ],
+      "params": {
+        "r_mA": 700,
+        "theta_deg": null,
+        "R_mA": null
+      },
+      "positions_ang": [
+        [
+          -0.35,
+          0.0,
+          0.0
+        ],
+        [
+          0.35,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "order": 3,
+      "id": "h2_r0735",
+      "system": "h2",
+      "n_atoms": 2,
+      "species": [
+        "H",
+        "H"
+      ],
+      "params": {
+        "r_mA": 735,
+        "theta_deg": null,
+        "R_mA": null
+      },
+      "positions_ang": [
+        [
+          -0.3675,
+          0.0,
+          0.0
+        ],
+        [
+          0.3675,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "order": 4,
+      "id": "h2_r0740",
+      "system": "h2",
+      "n_atoms": 2,
+      "species": [
+        "H",
+        "H"
+      ],
+      "params": {
+        "r_mA": 740,
+        "theta_deg": null,
+        "R_mA": null
+      },
+      "positions_ang": [
+        [
+          -0.37,
+          0.0,
+          0.0
+        ],
+        [
+          0.37,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "order": 5,
+      "id": "h2_r0750",
+      "system": "h2",
+      "n_atoms": 2,
+      "species": [
+        "H",
+        "H"
+      ],
+      "params": {
+        "r_mA": 750,
+        "theta_deg": null,
+        "R_mA": null
+      },
+      "positions_ang": [
+        [
+          -0.375,
+          0.0,
+          0.0
+        ],
+        [
+          0.375,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "order": 6,
+      "id": "h2_r0800",
+      "system": "h2",
+      "n_atoms": 2,
+      "species": [
+        "H",
+        "H"
+      ],
+      "params": {
+        "r_mA": 800,
+        "theta_deg": null,
+        "R_mA": null
+      },
+      "positions_ang": [
+        [
+          -0.4,
+          0.0,
+          0.0
+        ],
+        [
+          0.4,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "order": 7,
+      "id": "h2_r0900",
+      "system": "h2",
+      "n_atoms": 2,
+      "species": [
+        "H",
+        "H"
+      ],
+      "params": {
+        "r_mA": 900,
+        "theta_deg": null,
+        "R_mA": null
+      },
+      "positions_ang": [
+        [
+          -0.45,
+          0.0,
+          0.0
+        ],
+        [
+          0.45,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "order": 8,
+      "id": "h2_r1000",
+      "system": "h2",
+      "n_atoms": 2,
+      "species": [
+        "H",
+        "H"
+      ],
+      "params": {
+        "r_mA": 1000,
+        "theta_deg": null,
+        "R_mA": null
+      },
+      "positions_ang": [
+        [
+          -0.5,
+          0.0,
+          0.0
+        ],
+        [
+          0.5,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "order": 9,
+      "id": "h2_r1200",
+      "system": "h2",
+      "n_atoms": 2,
+      "species": [
+        "H",
+        "H"
+      ],
+      "params": {
+        "r_mA": 1200,
+        "theta_deg": null,
+        "R_mA": null
+      },
+      "positions_ang": [
+        [
+          -0.6,
+          0.0,
+          0.0
+        ],
+        [
+          0.6,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "order": 10,
+      "id": "h2_r1500",
+      "system": "h2",
+      "n_atoms": 2,
+      "species": [
+        "H",
+        "H"
+      ],
+      "params": {
+        "r_mA": 1500,
+        "theta_deg": null,
+        "R_mA": null
+      },
+      "positions_ang": [
+        [
+          -0.75,
+          0.0,
+          0.0
+        ],
+        [
+          0.75,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "order": 11,
+      "id": "h2_r2000",
+      "system": "h2",
+      "n_atoms": 2,
+      "species": [
+        "H",
+        "H"
+      ],
+      "params": {
+        "r_mA": 2000,
+        "theta_deg": null,
+        "R_mA": null
+      },
+      "positions_ang": [
+        [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "order": 12,
+      "id": "h3_r0740_a000_R1000",
+      "system": "h3",
+      "n_atoms": 3,
+      "species": [
+        "H",
+        "H",
+        "H"
+      ],
+      "params": {
+        "r_mA": 740,
+        "theta_deg": 0,
+        "R_mA": 1000
+      },
+      "positions_ang": [
+        [
+          -0.37,
+          0.0,
+          0.0
+        ],
+        [
+          0.37,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "order": 13,
+      "id": "h3_r0740_a000_R1200",
+      "system": "h3",
+      "n_atoms": 3,
+      "species": [
+        "H",
+        "H",
+        "H"
+      ],
+      "params": {
+        "r_mA": 740,
+        "theta_deg": 0,
+        "R_mA": 1200
+      },
+      "positions_ang": [
+        [
+          -0.37,
+          0.0,
+          0.0
+        ],
+        [
+          0.37,
+          0.0,
+          0.0
+        ],
+        [
+          1.2,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "order": 14,
+      "id": "h3_r0740_a000_R1600",
+      "system": "h3",
+      "n_atoms": 3,
+      "species": [
+        "H",
+        "H",
+        "H"
+      ],
+      "params": {
+        "r_mA": 740,
+        "theta_deg": 0,
+        "R_mA": 1600
+      },
+      "positions_ang": [
+        [
+          -0.37,
+          0.0,
+          0.0
+        ],
+        [
+          0.37,
+          0.0,
+          0.0
+        ],
+        [
+          1.6,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "order": 15,
+      "id": "h3_r0740_a000_R2000",
+      "system": "h3",
+      "n_atoms": 3,
+      "species": [
+        "H",
+        "H",
+        "H"
+      ],
+      "params": {
+        "r_mA": 740,
+        "theta_deg": 0,
+        "R_mA": 2000
+      },
+      "positions_ang": [
+        [
+          -0.37,
+          0.0,
+          0.0
+        ],
+        [
+          0.37,
+          0.0,
+          0.0
+        ],
+        [
+          2.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "order": 16,
+      "id": "h3_r0740_a000_R2600",
+      "system": "h3",
+      "n_atoms": 3,
+      "species": [
+        "H",
+        "H",
+        "H"
+      ],
+      "params": {
+        "r_mA": 740,
+        "theta_deg": 0,
+        "R_mA": 2600
+      },
+      "positions_ang": [
+        [
+          -0.37,
+          0.0,
+          0.0
+        ],
+        [
+          0.37,
+          0.0,
+          0.0
+        ],
+        [
+          2.6,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "order": 17,
+      "id": "h3_r0740_a000_R3000",
+      "system": "h3",
+      "n_atoms": 3,
+      "species": [
+        "H",
+        "H",
+        "H"
+      ],
+      "params": {
+        "r_mA": 740,
+        "theta_deg": 0,
+        "R_mA": 3000
+      },
+      "positions_ang": [
+        [
+          -0.37,
+          0.0,
+          0.0
+        ],
+        [
+          0.37,
+          0.0,
+          0.0
+        ],
+        [
+          3.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "order": 18,
+      "id": "h3_r0740_a045_R1000",
+      "system": "h3",
+      "n_atoms": 3,
+      "species": [
+        "H",
+        "H",
+        "H"
+      ],
+      "params": {
+        "r_mA": 740,
+        "theta_deg": 45,
+        "R_mA": 1000
+      },
+      "positions_ang": [
+        [
+          -0.37,
+          0.0,
+          0.0
+        ],
+        [
+          0.37,
+          0.0,
+          0.0
+        ],
+        [
+          0.7071067811865476,
+          0.7071067811865476,
+          0.0
+        ]
+      ]
+    },
+    {
+      "order": 19,
+      "id": "h3_r0740_a045_R1200",
+      "system": "h3",
+      "n_atoms": 3,
+      "species": [
+        "H",
+        "H",
+        "H"
+      ],
+      "params": {
+        "r_mA": 740,
+        "theta_deg": 45,
+        "R_mA": 1200
+      },
+      "positions_ang": [
+        [
+          -0.37,
+          0.0,
+          0.0
+        ],
+        [
+          0.37,
+          0.0,
+          0.0
+        ],
+        [
+          0.848528137423857,
+          0.848528137423857,
+          0.0
+        ]
+      ]
+    },
+    {
+      "order": 20,
+      "id": "h3_r0740_a045_R1600",
+      "system": "h3",
+      "n_atoms": 3,
+      "species": [
+        "H",
+        "H",
+        "H"
+      ],
+      "params": {
+        "r_mA": 740,
+        "theta_deg": 45,
+        "R_mA": 1600
+      },
+      "positions_ang": [
+        [
+          -0.37,
+          0.0,
+          0.0
+        ],
+        [
+          0.37,
+          0.0,
+          0.0
+        ],
+        [
+          1.1313708498984762,
+          1.1313708498984762,
+          0.0
+        ]
+      ]
+    },
+    {
+      "order": 21,
+      "id": "h3_r0740_a045_R2000",
+      "system": "h3",
+      "n_atoms": 3,
+      "species": [
+        "H",
+        "H",
+        "H"
+      ],
+      "params": {
+        "r_mA": 740,
+        "theta_deg": 45,
+        "R_mA": 2000
+      },
+      "positions_ang": [
+        [
+          -0.37,
+          0.0,
+          0.0
+        ],
+        [
+          0.37,
+          0.0,
+          0.0
+        ],
+        [
+          1.4142135623730951,
+          1.4142135623730951,
+          0.0
+        ]
+      ]
+    },
+    {
+      "order": 22,
+      "id": "h3_r0740_a045_R2600",
+      "system": "h3",
+      "n_atoms": 3,
+      "species": [
+        "H",
+        "H",
+        "H"
+      ],
+      "params": {
+        "r_mA": 740,
+        "theta_deg": 45,
+        "R_mA": 2600
+      },
+      "positions_ang": [
+        [
+          -0.37,
+          0.0,
+          0.0
+        ],
+        [
+          0.37,
+          0.0,
+          0.0
+        ],
+        [
+          1.8384776310850237,
+          1.8384776310850237,
+          0.0
+        ]
+      ]
+    },
+    {
+      "order": 23,
+      "id": "h3_r0740_a045_R3000",
+      "system": "h3",
+      "n_atoms": 3,
+      "species": [
+        "H",
+        "H",
+        "H"
+      ],
+      "params": {
+        "r_mA": 740,
+        "theta_deg": 45,
+        "R_mA": 3000
+      },
+      "positions_ang": [
+        [
+          -0.37,
+          0.0,
+          0.0
+        ],
+        [
+          0.37,
+          0.0,
+          0.0
+        ],
+        [
+          2.121320343559643,
+          2.121320343559643,
+          0.0
+        ]
+      ]
+    },
+    {
+      "order": 24,
+      "id": "h3_r0740_a090_R1000",
+      "system": "h3",
+      "n_atoms": 3,
+      "species": [
+        "H",
+        "H",
+        "H"
+      ],
+      "params": {
+        "r_mA": 740,
+        "theta_deg": 90,
+        "R_mA": 1000
+      },
+      "positions_ang": [
+        [
+          -0.37,
+          0.0,
+          0.0
+        ],
+        [
+          0.37,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "order": 25,
+      "id": "h3_r0740_a090_R1200",
+      "system": "h3",
+      "n_atoms": 3,
+      "species": [
+        "H",
+        "H",
+        "H"
+      ],
+      "params": {
+        "r_mA": 740,
+        "theta_deg": 90,
+        "R_mA": 1200
+      },
+      "positions_ang": [
+        [
+          -0.37,
+          0.0,
+          0.0
+        ],
+        [
+          0.37,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.2,
+          0.0
+        ]
+      ]
+    },
+    {
+      "order": 26,
+      "id": "h3_r0740_a090_R1600",
+      "system": "h3",
+      "n_atoms": 3,
+      "species": [
+        "H",
+        "H",
+        "H"
+      ],
+      "params": {
+        "r_mA": 740,
+        "theta_deg": 90,
+        "R_mA": 1600
+      },
+      "positions_ang": [
+        [
+          -0.37,
+          0.0,
+          0.0
+        ],
+        [
+          0.37,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.6,
+          0.0
+        ]
+      ]
+    },
+    {
+      "order": 27,
+      "id": "h3_r0740_a090_R2000",
+      "system": "h3",
+      "n_atoms": 3,
+      "species": [
+        "H",
+        "H",
+        "H"
+      ],
+      "params": {
+        "r_mA": 740,
+        "theta_deg": 90,
+        "R_mA": 2000
+      },
+      "positions_ang": [
+        [
+          -0.37,
+          0.0,
+          0.0
+        ],
+        [
+          0.37,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          2.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "order": 28,
+      "id": "h3_r0740_a090_R2600",
+      "system": "h3",
+      "n_atoms": 3,
+      "species": [
+        "H",
+        "H",
+        "H"
+      ],
+      "params": {
+        "r_mA": 740,
+        "theta_deg": 90,
+        "R_mA": 2600
+      },
+      "positions_ang": [
+        [
+          -0.37,
+          0.0,
+          0.0
+        ],
+        [
+          0.37,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          2.6,
+          0.0
+        ]
+      ]
+    },
+    {
+      "order": 29,
+      "id": "h3_r0740_a090_R3000",
+      "system": "h3",
+      "n_atoms": 3,
+      "species": [
+        "H",
+        "H",
+        "H"
+      ],
+      "params": {
+        "r_mA": 740,
+        "theta_deg": 90,
+        "R_mA": 3000
+      },
+      "positions_ang": [
+        [
+          -0.37,
+          0.0,
+          0.0
+        ],
+        [
+          0.37,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.0,
+          0.0
+        ]
+      ]
+    }
+  ],
+  "h_ang": 5e-05,
+  "constants": {
+    "ce_ev_per_ha": 27.211386245981
+  },
+  "thresholds": {
+    "tau_e_ev": 0.01,
+    "p_weak": 0.8,
+    "spin_tol": 1e-07,
+    "ortho_tol": 1e-10,
+    "range_tol": 1e-08
+  },
+  "methods": {
+    "h2": {
+      "method": "FCI",
+      "function": "h2_rhf_fci",
+      "basis": "sto-3g",
+      "charge": 0,
+      "pyscf_spin": 0,
+      "n_alpha_minus_beta": 0,
+      "state": "lowest FCI singlet",
+      "energy_field": "e_fci_ha"
+    },
+    "h3": {
+      "method": "FCI",
+      "function": "h3_fci_spectrum",
+      "basis": "sto-3g",
+      "charge": 0,
+      "pyscf_spin": 1,
+      "n_alpha_minus_beta": 1,
+      "state": "D0, lowest doublet after identification with <S^2>",
+      "energy_field": "energies_ha[doublet_idx[0]]"
+    },
+    "reference_atom": {
+      "method": "ROHF",
+      "function": "h_atom_energy_ha",
+      "basis": "sto-3g",
+      "charge": 0,
+      "pyscf_spin": 1
+    }
+  },
+  "force": "F = -C_E (U(X+h e) - U(X-h e)) / (2 h), U the raw FCI energy in Eh",
+  "units": {
+    "positions": "angstrom",
+    "u_ha": "hartree",
+    "energy_ev": "eV",
+    "forces_ev_ang": "eV/angstrom",
+    "h_ang": "angstrom",
+    "residual_force_sum_ev_ang": "eV/angstrom",
+    "residual_moment_ev": "eV"
+  },
+  "e_h_ha": -0.46658184955727533,
+  "versions": {
+    "python": "3.13.1",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.5.5",
+    "pyscf": "2.15.1",
+    "matplotlib": "3.11.2"
+  },
+  "code": {
+    "revision": "59b1eb4e976fcda1d53cdca2ba1fcc5b52a1d05c",
+    "files": {
+      "mlip/quantum.py": "c82b866d035815910b29807e6aa3f2b6f49b25e5d479744ca131b1a5e2b84d1a",
+      "mlip/dataset.py": "636b795321a2981a632c9562d07b26d627bf753137180d5ce887a3096bb1544d",
+      "mlip/h3_rules.py": "47581c16073ad75a106fb6c0e2284e56955c4632370c2ee3b836e6690166e140",
+      "experiments/b5_dataset.py": "ac933bf3cc7bee486b4c94cf37f050d6c07513e84e0e7370f3a266e5159514c0"
+    },
+    "digest": "5f8e8d291568e77f93bba9bd851e8fcb24a82da13a798fc5ce77a15c9d846439"
+  },
+  "fingerprints": {
+    "plan": "c44a2020ddd46f37f31fc48cd89b37691042a6790310b9692579a59b208791a5",
+    "params": "e3d7bd4f6323269e64feadf00a792ec3bbae69de5e0e1df4c288248f80a0567f",
+    "code": "5f8e8d291568e77f93bba9bd851e8fcb24a82da13a798fc5ce77a15c9d846439"
+  }
+}

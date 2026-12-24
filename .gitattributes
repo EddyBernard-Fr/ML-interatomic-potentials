@@ -1,0 +1,3 @@
+# Preserve the exact bytes recorded by the Part B audit.
+results/b5/*.json -text
+results/b5/*.jsonl -text

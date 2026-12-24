@@ -1,0 +1,174 @@
+{
+  "protocol_version": "b6-1",
+  "b5_run_id": "b5-20261223T124614Z-e3d7bd4f",
+  "thresholds": {
+    "tau_geom_ang": 0.02,
+    "numeric_equivalence_ang": 1e-08
+  },
+  "assignment_rule": {
+    "unit": "milli-angstrom (integer parameters of the B.5 plan)",
+    "rule": {
+      "h2": {
+        "parameter": "r_mA",
+        "validation": [
+          650,
+          1000
+        ],
+        "test": [
+          800,
+          1500
+        ]
+      },
+      "h3": {
+        "parameter": "R_mA",
+        "validation": [
+          1200
+        ],
+        "test": [
+          2000
+        ]
+      },
+      "other_values": "train"
+    },
+    "groups": "Connect centres of the same system if dgeom <= tau_geom or if both are H3 with equal (r_mA, R_mA). Assign each connected component to a single set.",
+    "independent_of": "energies and forces"
+  },
+  "train": [
+    "h2_r0550",
+    "h2_r0700",
+    "h2_r0735",
+    "h2_r0740",
+    "h2_r0750",
+    "h2_r0900",
+    "h2_r1200",
+    "h2_r2000",
+    "h3_r0740_a000_R1000",
+    "h3_r0740_a000_R1600",
+    "h3_r0740_a000_R2600",
+    "h3_r0740_a000_R3000",
+    "h3_r0740_a045_R1000",
+    "h3_r0740_a045_R1600",
+    "h3_r0740_a045_R2600",
+    "h3_r0740_a045_R3000",
+    "h3_r0740_a090_R1000",
+    "h3_r0740_a090_R1600",
+    "h3_r0740_a090_R2600",
+    "h3_r0740_a090_R3000"
+  ],
+  "validation": [
+    "h2_r0650",
+    "h2_r1000",
+    "h3_r0740_a000_R1200",
+    "h3_r0740_a045_R1200",
+    "h3_r0740_a090_R1200"
+  ],
+  "test": [
+    "h2_r0800",
+    "h2_r1500",
+    "h3_r0740_a000_R2000",
+    "h3_r0740_a045_R2000",
+    "h3_r0740_a090_R2000"
+  ],
+  "rho": [
+    {
+      "system": "H2",
+      "sets": [
+        "A",
+        "V"
+      ],
+      "value_ang": 0.04999999999999993,
+      "pair": [
+        "h2_r0700",
+        "h2_r0650"
+      ]
+    },
+    {
+      "system": "H2",
+      "sets": [
+        "A",
+        "T"
+      ],
+      "value_ang": 0.050000000000000044,
+      "pair": [
+        "h2_r0750",
+        "h2_r0800"
+      ]
+    },
+    {
+      "system": "H2",
+      "sets": [
+        "V",
+        "T"
+      ],
+      "value_ang": 0.15000000000000002,
+      "pair": [
+        "h2_r0650",
+        "h2_r0800"
+      ]
+    },
+    {
+      "system": "H3",
+      "sets": [
+        "A",
+        "V"
+      ],
+      "value_ang": 0.1894916608186803,
+      "pair": [
+        "h3_r0740_a090_R1000",
+        "h3_r0740_a090_R1200"
+      ]
+    },
+    {
+      "system": "H3",
+      "sets": [
+        "A",
+        "T"
+      ],
+      "value_ang": 0.3917129672018673,
+      "pair": [
+        "h3_r0740_a090_R1600",
+        "h3_r0740_a090_R2000"
+      ]
+    },
+    {
+      "system": "H3",
+      "sets": [
+        "V",
+        "T"
+      ],
+      "value_ang": 0.778190279076675,
+      "pair": [
+        "h3_r0740_a090_R1200",
+        "h3_r0740_a090_R2000"
+      ]
+    }
+  ],
+  "composition": {
+    "train": {
+      "groups": 10,
+      "h2": 8,
+      "h3": 12,
+      "centres": 20,
+      "components": 156
+    },
+    "validation": {
+      "groups": 3,
+      "h2": 2,
+      "h3": 3,
+      "centres": 5,
+      "components": 39
+    },
+    "test": {
+      "groups": 3,
+      "h2": 2,
+      "h3": 3,
+      "centres": 5,
+      "components": 39
+    }
+  },
+  "source_digests": {
+    "manifest.json": "8e855d251f6dbf1aafbc07f24564783fb0794698757d50ef9ce9487a8fa69338",
+    "history.jsonl": "02e76a22d8fc8c45aaef92684ac95f150b7e2e78aeb7ceba0616d5fc4773696f",
+    "accepted.jsonl": "fd8984ec2dc87011b01ffdddfb1bc92d0527eb6c4651618565779a8103303f6e"
+  }
+}

@@ -1,0 +1,2 @@
+id_x,id_y,cut,R_x_ang,R_y_ang,R_mid_ang,delta_mid_ang,delta01_x_ev,delta01_y_ev,delta12_x_ev,delta12_y_ev,p00,p01,p10,p11,sigma2_min,domain,switch,weak_link,weak_plane,reasons,cause,controls_ok,minors_err
+lat_d+0.0400,lat_d-0.0400,lateral,0.6808587988004846,0.6008587988004845,0.6408587988004846,0.0,1.3144956892599933,1.4384159945417783,23.876524314347005,25.046575957177993,9.491059803138074e-29,0.9863386817079963,0.9955678073005477,8.645499520354302e-29,0.9863386817079963,state_and_plane,true,true,false,switch;weak_link,,true,2.220446049250313e-16
