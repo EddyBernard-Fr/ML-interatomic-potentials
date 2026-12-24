@@ -13,12 +13,6 @@ The dataset contains 30 geometries and 234 Cartesian force components.
 The split keeps 16 geometry groups intact and assigns 20 / 5 / 5 geometries
 to training, validation and testing. The held-out points assess radial
 interpolation on the sampled molecular cuts.
-![Grouped split for H₂ and H₃](results/b6/b6_partition.png)
-
-## Morse potential (A.1)
-
-Analytical Morse potential for a diatomic molecule, used as a reference to
-check machine-learning interatomic potentials later in the project.
 
 
 ## Contents
@@ -64,6 +58,11 @@ check machine-learning interatomic potentials later in the project.
 - `experiments/b6_partition.py`: reads `results/b5/` (read-only), writes `results/b6/` (B.6).
 - `tests/test_partition.py`: tests of B.6 on a synthetic B.5 series (no PySCF needed).
 
+
+## Morse potential (A.1)
+
+Analytical Morse potential for a diatomic molecule, used as a reference to
+check machine-learning interatomic potentials later in the project.
 
 ## Model
 
